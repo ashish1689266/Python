@@ -1,45 +1,51 @@
-class Book:
+def addition():
 
-    def __init__(self, title, author):
+    a = int(input("Enter a number"))
 
-        self.title = title
+    b = int(input("Enter another"))
 
-        self.author = author
+    except ValueError:
 
-        self.is_borrowed = False
+    print ("you hav to enter an integer")
 
-    def borrow(self):
+    return (a + b)
 
-        if self.is_borrowed is False:
+result = addition()
 
-            print("Your book is available, book borrowed!")
+print(result)
 
-        else:
+def substraction():
 
-            print("Book unavailable!")
+    c = int(input("Enter a number"))
 
-    def return_book(self):
+    d = int(input("Enter another number"))
 
-        self.is_borrowed = False
+    return (c - d)
 
-        print("Book returned!")
+result = substraction()
 
-book_1 = Book("IT", "Stephen King")
+print(result)
 
-book_2 = Book("Shawshank Redemption", "Stephen King")
+def multiplication():
 
-book_3 = Book("The Discovery of India", "Jawaharlal Nehru")
+    e = int(input("Enter a number"))
 
-Books = [book_1, book_2, book_3]
+    f = int(input("Enter another number"))
 
-book_1.borrow()
+    return(e * f)
 
-book_2.borrow()
+result = multiplication()
 
-book_3.borrow()
+print(result)
 
-book_1.return_book()
+def division():
 
-book_2.return_book()
+    g = int(input("Enter a number"))
 
-book_3.return_book()
+    h = int(input("Enter another number"))
+
+    return(g / h)
+
+result = division()
+
+print(result)

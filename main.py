@@ -1,29 +1,48 @@
-<<<<<<< HEAD
-import turtle
-t=turtle.Turtle()
-for i in range(30):
-    t.forward(i*10)
-    t.right(90)
+# nested loops
+# for i in range(6, 11, 1):
+#     for j in range(1, 11, 1):
+#         print(i , " x ", j, " = ", i*j)
+#     print()
 
-turtle.done()
-=======
-# Inheritance
 
-class humans():
-    def __init__(self, color, weight):
-        self.color = color
-        self.weight = weight
 
-    def display(self):
-        print(self.color)
-        print(self.weight)
+# num = 6
+# while num < 16:
+#     multiplier = 1
+#     while multiplier < 11:
+#         print(num , " x ", multiplier, " = ", num*multiplier)
+#         multiplier += 1
+#     num += 1
+#     print()
 
-class me(humans):
-    def __init__(self, color, weight):
-        super().__init__(color, weight)
 
-ob1 = humans("Brown", "2kg")
-ob2 = me("red", "2.5kg")
+# for num in range(2, 11, 2):
+#     multiplier = 1
+#     while multiplier < 11:
+#         print(num * multiplier)
+#         multiplier += 1
+#     print()
 
-ob2.display()
->>>>>>> f8092a95e889da926979689dd06d750a9009209d
+
+# num = 1
+# while num < 20:
+#     for multiplier in range(1, 11, 1):
+#         print(num * multiplier)
+#     num += 2
+#     print()
+
+
+print("Starting the program")
+while True:
+    conti = input("Do you wish to continue (y/n)")
+    num_start = int(input("Enter a starting number to print table: "))
+    num_end = int(input("Enter an ending number: "))
+    if conti == "y":
+        for i in range(num_start, num_end+1, 1):
+            multiplier = 1
+            while multiplier < 11:
+                print(i * multiplier)
+                multiplier += 1
+            print()
+    else:
+        break
